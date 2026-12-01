@@ -15,6 +15,7 @@ import {
   Languages,
   Clock,
   Target,
+  Plane,
 } from 'lucide-react';
 import Layout from '@theme/Layout';
 
@@ -171,10 +172,10 @@ function HomePage() {
 
   const subpages: Subpage[] = [
     {
-      title: "Personal Toolkit",
+      title: "Taskon App",
       desc: "Collection of utilities and scripts for automation.",
       icon: Wrench,
-      link: "https://luchobazz.github.io/personal-toolkit/docs/intro/",
+      link: "https://taskonai.lovable.app",
     },
     {
       title: "Knowledge Core",
@@ -183,10 +184,10 @@ function HomePage() {
       link: "https://luchobazz.github.io/knowledge-core/docs/intro",
     },
     {
-      title: "AI Handbook",
-      desc: "Notes and guides about AI and Machine Learning.",
+      title: "Prompt Composer",
+      desc: "Prompt COmposer",
       icon: Cpu,
-      link: "https://luchobazz.github.io/ai-handbook/docs/intro",
+      link: "https://prompt-composer-website.lovable.app",
     },
     {
       title: "Cpp Algorithm Snippets",
@@ -271,6 +272,12 @@ function HomePage() {
       desc: "Compare work hours across countries and see how they affect your sleep.",
       icon: Clock,
       link: "/about-me/apps/work-schedule-comparator",
+    },
+    {
+      title: "Migration Simulator",
+      desc: "Simulate migration routes from Colombia to Spain toward Spanish citizenship.",
+      icon: Plane,
+      link: "/about-me/apps/simulator-migration",
     },
   ];
 
