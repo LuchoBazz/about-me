@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkabout_me=globalThis.webpackChunkabout_me||[]).push([[1903],{1912(a){a.exports=JSON.parse('{"blogBasePath":"/about-me/blog","blogTitle":"Blog","authorsListPath":"/about-me/blog/authors"}')}}]);
