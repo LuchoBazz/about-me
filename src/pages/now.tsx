@@ -68,16 +68,16 @@ function NowPage() {
       icon: <Languages className="w-6 h-6" />,
       color: "text-emerald-500",
       bg: "bg-emerald-100 dark:bg-emerald-900/30",
-      startDateTime: "2025-"
+      startDateTime: "2025-01-27"
     },
     {
       category: "Work",
       title: "Back-End Software Engineer",
-      subtitle: "Working at Instaleap by Instacart",
+      subtitle: "Working at Instaleap by Instacart, aiming for senior-level skills",
       icon: <Briefcase className="w-6 h-6" />,
       color: "text-blue-500",
       bg: "bg-blue-100 dark:bg-blue-900/30",
-      startDateTime: "2025-"
+      startDateTime: "2022-10-26"
     },
     {
       category: "Health",
@@ -86,38 +86,93 @@ function NowPage() {
       icon: <Dumbbell className="w-6 h-6" />,
       color: "text-rose-500",
       bg: "bg-rose-100 dark:bg-rose-900/30",
-      startDateTime: "2025-"
+      startDateTime: "2025-09"
     },
     {
-      category: "Education",
-      title: "Master's Degree Scholarships",
-      subtitle: "Applying to various programs",
-      icon: <GraduationCap className="w-6 h-6" />,
-      color: "text-purple-500",
-      bg: "bg-purple-100 dark:bg-purple-900/30",
-      startDateTime: "2025-"
-    },
-    {
-      category: "Side project",
-      title: "Taskon",
-      subtitle: "Building an office productivity tools app",
+      category: "Work",
+      title: "Job Search",
+      subtitle: "Looking for roles that fit my goal of moving to Spain (digital nomad visa)",
       icon: <Briefcase className="w-6 h-6" />,
-      color: "text-indigo-500",
-      bg: "bg-indigo-100 dark:bg-indigo-900/30",
-      startDateTime: "2025-12-20"
-    },
-    {
-      category: "Reading",
-      title: "The Richest Man in Babylon",
-      subtitle: "by George S. Clason",
-      icon: <BookOpen className="w-6 h-6" />,
-      color: "text-amber-500",
-      bg: "bg-amber-100 dark:bg-amber-900/30",
-      startDateTime: "2025-"
+      color: "text-blue-500",
+      bg: "bg-blue-100 dark:bg-blue-900/30",
+      startDateTime: "2026-12-07"
     },
   ];
 
   const activityHistoryItems = [
+    {
+      category: "Projects",
+      title: "Taskon",
+      subtitle: "Office productivity tools app (paused)",
+      icon: <Briefcase className="w-6 h-6" />,
+      color: "text-indigo-500",
+      bg: "bg-indigo-100 dark:bg-indigo-900/30",
+      startDateLabel: "December 20, 2025",
+      endDateLabel: "December 2026",
+      startDateTime: "2025-12-20",
+      endDateTime: "2026-12"
+    },
+    {
+      category: "Education",
+      title: "Master's Degree Scholarships",
+      subtitle: "Applied to various programs (paused; may resume as a path to Spain)",
+      icon: <GraduationCap className="w-6 h-6" />,
+      color: "text-purple-500",
+      bg: "bg-purple-100 dark:bg-purple-900/30",
+      startDateLabel: "November 2025",
+      endDateLabel: "November 29, 2026",
+      startDateTime: "2025-11",
+      endDateTime: "2026-11-29"
+    },
+    {
+      category: "Projects",
+      title: "IELTS Mastery Hub",
+      subtitle: "Free open-source desktop app to prepare for the IELTS (TypeScript + Rust/Tauri)",
+      icon: <BookOpen className="w-6 h-6" />,
+      color: "text-indigo-500",
+      bg: "bg-indigo-100 dark:bg-indigo-900/30",
+      startDateLabel: "February 7, 2026",
+      endDateLabel: "September 12, 2026",
+      startDateTime: "2026-02-07",
+      endDateTime: "2026-09-12"
+    },
+    {
+      category: "Projects",
+      title: "Quick Test CLI",
+      subtitle: "Command Line Interface (CLI) for Stress Testing for Competitive Programming",
+      icon: <BookOpen className="w-6 h-6" />,
+      color: "text-indigo-500",
+      bg: "bg-indigo-100 dark:bg-indigo-900/30",
+      dot: "bg-indigo-500",
+      startDateLabel: "April 30, 2021",
+      endDateLabel: "July 13, 2026",
+      startDateTime: "2021-04-30",
+      endDateTime: "2026-07-13"
+    },
+    {
+      category: "Reading",
+      title: "Clear Thinking",
+      subtitle: "by Shane Parrish, in English (paused, did not finish)",
+      icon: <BookOpen className="w-6 h-6" />,
+      color: "text-amber-500",
+      bg: "bg-amber-100 dark:bg-amber-900/30",
+      startDateLabel: "May 2026",
+      endDateLabel: "June 2026",
+      startDateTime: "2026-05",
+      endDateTime: "2026-06"
+    },
+    {
+      category: "Reading",
+      title: "The Richest Man in Babylon",
+      subtitle: "by George S. Clason (paused, did not finish)",
+      icon: <BookOpen className="w-6 h-6" />,
+      color: "text-amber-500",
+      bg: "bg-amber-100 dark:bg-amber-900/30",
+      startDateLabel: "January 8, 2026",
+      endDateLabel: "February 1, 2026",
+      startDateTime: "2026-01-08",
+      endDateTime: "2026-02-01"
+    },
     {
       category: "Projects",
       title: "Archiving my Past",
@@ -189,19 +244,6 @@ function NowPage() {
       endDateLabel: "July 15, 2022",
       startDateTime: "2022-07-05",
       endDateTime: "2022-07-15"
-    },
-    {
-      category: "Projects",
-      title: "Quick Test CLI",
-      subtitle: "Command Line Interface (CLI) for Stress Testing for Competitive Programming (At present, I only provide support)",
-      icon: <BookOpen className="w-6 h-6" />,
-      color: "text-indigo-500",
-      bg: "bg-indigo-100 dark:bg-indigo-900/30",
-      dot: "bg-indigo-500",
-      startDateLabel: "May 2021",
-      endDateLabel: "May 2022",
-      startDateTime: "2021-05-01",
-      endDateTime: "2022-05-31"
     },
     {
       category: "Work",
@@ -318,7 +360,7 @@ function NowPage() {
 
                 <div className="mt-6 flex items-center gap-2 text-xs font-mono text-slate-400 bg-slate-100 dark:bg-slate-900 w-fit px-3 py-1 rounded-full border border-slate-200 dark:border-slate-800">
                   <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></div>
-                  Last updated: January 8, 2026
+                  Last updated: December 7, 2026
                 </div>
               </header>
 
