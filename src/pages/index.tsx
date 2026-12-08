@@ -279,6 +279,12 @@ function HomePage() {
       icon: Plane,
       link: "/about-me/apps/simulator-migration",
     },
+    {
+      title: "World Map",
+      desc: "Pick a country on the world map; Spain opens a province map of room rents and migrant population.",
+      icon: Globe,
+      link: "/about-me/apps/world-map",
+    },
   ];
 
   const launchedProjects: LaunchedProject[] = [
